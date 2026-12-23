@@ -238,6 +238,14 @@ wheels = [
 ]
 
 [[package]]
+name = "hershey-fonts"
+version = "2.1.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/67/7b/6b42706a7a7bc88aa4aea1d19793c7d44709c4bf115ffeb5216b0ffe2dce/Hershey_Fonts-2.1.0-py2.py3-none-any.whl", hash = "sha256:e53ef56bdef231f10f0576a6570f49fcc8442e45115028bc52a7ade15d824581", size = 63934, upload-time = "2021-09-13T14:55:23.223Z" },
+]
+
+[[package]]
 name = "hf-xet"
 version = "1.8.0"
 source = { registry = "https://pypi.org/simple" }
@@ -921,6 +929,7 @@ dependencies = [
     { name = "burger" },
     { name = "fonttools" },
     { name = "h5py" },
+    { name = "hershey-fonts" },
     { name = "huggingface-hub" },
     { name = "mujoco" },
     { name = "numpy" },
@@ -943,6 +952,7 @@ requires-dist = [
     { name = "burger", editable = "third_party/BURGER" },
     { name = "fonttools", specifier = ">=4.68.0" },
     { name = "h5py" },
+    { name = "hershey-fonts", specifier = ">=2.1.0" },
     { name = "huggingface-hub" },
     { name = "mujoco", specifier = "==3.17.0" },
     { name = "numpy" },

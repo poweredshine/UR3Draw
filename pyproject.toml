@@ -19,6 +19,7 @@ dependencies = [
   "burger",
   "fonttools>=4.68.0",
   "scikit-image>=0.26.0",
+  "hershey-fonts>=2.1.0",
 ]
 
 [project.optional-dependencies]
